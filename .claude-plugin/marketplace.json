@@ -1,0 +1,13 @@
+{
+  "name": "sec-audit",
+  "owner": { "name": "Abdulkhakim", "url": "https://github.com/hhaakkimm" },
+  "plugins": [
+    {
+      "name": "sec-audit",
+      "source": "./",
+      "description": "Security review of branch/MR changes, triage of scanner findings, dependency audit.",
+      "version": "1.0.0",
+      "category": "security"
+    }
+  ]
+}

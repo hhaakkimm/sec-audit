@@ -1,0 +1,10 @@
+{
+  "name": "sec-audit",
+  "description": "Security review of code changes, triage of scanner/pentest findings, and dependency audit. Russian-language reports.",
+  "version": "1.0.0",
+  "author": { "name": "Abdulkhakim", "url": "https://github.com/hhaakkimm" },
+  "homepage": "https://github.com/hhaakkimm/sec-audit",
+  "repository": "https://github.com/hhaakkimm/sec-audit",
+  "license": "CC-BY-SA-4.0",
+  "keywords": ["security", "code-review", "triage", "dependencies", "owasp"]
+}
