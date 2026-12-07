@@ -1,5 +1,6 @@
 {
   "name": "sec-audit",
+  "description": "Security review, finding triage and dependency audit for Claude Code.",
   "owner": { "name": "Abdulkhakim", "url": "https://github.com/hhaakkimm" },
   "plugins": [
     {
